@@ -3,142 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TimeHop Tours | Destinations</title>
+    <title>TimeHop Tours - Destinations</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <div class="container navbar">
-            <a href="index.html" class="logo">TimeHop <span>Tours</span></a>
+        <div class="container header-box">
+            <a href="index.html" class="logo">TimeHop Tours</a>
             <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="destinations.html" class="active">Destinations</a></li>
-                    <li><a href="booking.html">Booking & Protocol</a></li>
-                </ul>
+                <a href="index.html">Home</a>
+                <a href="destinations.html" class="active">Destinations</a>
+                <a href="booking.html">Booking & Protocol</a>
             </nav>
         </div>
     </header>
 
     <main class="container section">
-        <header class="page-header">
-            <h1>Time-Travel Packages</h1>
-            <p>Select a historical era below. All packages include round-trip wormhole transit and paradox insurance.</p>
-            
-            <!-- Static Filter Buttons (CSS only) -->
-            <div class="filter-bar">
-                <span class="filter-btn active-filter">All Eras</span>
-                <span class="filter-btn">Prehistoric</span>
-                <span class="filter-btn">Ancient World</span>
-                <span class="filter-btn">Modern History</span>
-                <span class="filter-btn">Far Future</span>
+        <h1>Time-Travel Packages</h1>
+        <p class="lead">Choose an era to see risk level, credit price, and details.</p>
+
+        <!-- Filter links using anchors (#) -->
+        <div class="filter-bar">
+            <a href="#all" class="filter-btn">All Eras</a>
+            <a href="#prehistoric" class="filter-btn">Prehistoric</a>
+            <a href="#ancient" class="filter-btn">Ancient</a>
+            <a href="#modern" class="filter-btn">Modern</a>
+            <a href="#future" class="filter-btn">Future</a>
+        </div>
+
+        <p class="filter-note">Tip: Click a category above (such as <strong>Future</strong>) to highlight that section.</p>
+
+        <!-- Prehistoric -->
+        <section id="prehistoric" class="era-group">
+            <h2>Prehistoric</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <p class="era-label">66,000,000 BC</p>
+                    <h3>Cretaceous Observation Tour</h3>
+                    <p>Watch prehistoric wildlife safely from a raised viewing platform.</p>
+                    <p class="risk-high">Risk: High</p>
+                    <p class="price">6,900 Credits</p>
+                    <a href="booking.html" class="btn btn-small">Book Now</a>
+                </div>
             </div>
-        </header>
+        </section>
 
-        <!-- Responsive CSS Grid -->
-        <section class="card-grid">
-            <article class="card">
-                <div class="card-banner era-dino">66,000,000 BC</div>
-                <div class="card-body">
-                    <div class="meta-row">
-                        <span class="tag">Prehistoric</span>
-                        <span class="risk risk-high">Risk: High</span>
-                    </div>
-                    <h3>Late Cretaceous Safari</h3>
-                    <p>Observe Tyrannosaurus Rex and Triceratops from an invisible hovering observation pod.</p>
-                    <div class="card-footer">
-                        <span class="price">6,900 Credits</span>
-                        <a href="booking.html" class="btn btn-small">Select Era</a>
-                    </div>
+        <!-- Ancient -->
+        <section id="ancient" class="era-group">
+            <h2>Ancient World</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <p class="era-label">2560 BC</p>
+                    <h3>Ancient Giza</h3>
+                    <p>Guided tour around Giza monuments and river valley sites.</p>
+                    <p class="risk-low">Risk: Low</p>
+                    <p class="price">4,500 Credits</p>
+                    <a href="booking.html" class="btn btn-small">Book Now</a>
                 </div>
-            </article>
 
-            <article class="card">
-                <div class="card-banner era-egypt">2560 BC</div>
-                <div class="card-body">
-                    <div class="meta-row">
-                        <span class="tag">Ancient World</span>
-                        <span class="risk risk-low">Risk: Low</span>
-                    </div>
-                    <h3>Ancient Giza & Nile</h3>
-                    <p>Witness Old Kingdom engineering marvels and attend a royal banquet in Memphis.</p>
-                    <div class="card-footer">
-                        <span class="price">4,500 Credits</span>
-                        <a href="booking.html" class="btn btn-small">Select Era</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-banner era-rome">80 AD</div>
-                <div class="card-body">
-                    <div class="meta-row">
-                        <span class="tag">Ancient World</span>
-                        <span class="risk risk-med">Risk: Medium</span>
-                    </div>
+                <div class="card">
+                    <p class="era-label">80 AD</p>
                     <h3>Imperial Rome</h3>
-                    <p>Attend the opening games of the Colosseum from VIP senator seating.</p>
-                    <div class="card-footer">
-                        <span class="price">3,900 Credits</span>
-                        <a href="booking.html" class="btn btn-small">Select Era</a>
-                    </div>
+                    <p>Explore Roman public squares, forums, and ancient landmarks.</p>
+                    <p class="risk-med">Risk: Medium</p>
+                    <p class="price">3,900 Credits</p>
+                    <a href="booking.html" class="btn btn-small">Book Now</a>
                 </div>
-            </article>
+            </div>
+        </section>
 
-            <article class="card">
-                <div class="card-banner era-renaissance">1504 AD</div>
-                <div class="card-body">
-                    <div class="meta-row">
-                        <span class="tag">Modern History</span>
-                        <span class="risk risk-low">Risk: Low</span>
-                    </div>
+        <!-- Modern -->
+        <section id="modern" class="era-group">
+            <h2>Modern History</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <p class="era-label">1504 AD</p>
                     <h3>Renaissance Florence</h3>
-                    <p>Explore master workshops, Medici palaces, and the birth of modern art.</p>
-                    <div class="card-footer">
-                        <span class="price">3,200 Credits</span>
-                        <a href="booking.html" class="btn btn-small">Select Era</a>
-                    </div>
+                    <p>Walk through historic piazzas and learn about Renaissance art.</p>
+                    <p class="risk-low">Risk: Low</p>
+                    <p class="price">3,200 Credits</p>
+                    <a href="booking.html" class="btn btn-small">Book Now</a>
                 </div>
-            </article>
 
-            <article class="card">
-                <div class="card-banner era-roaring">1925 AD</div>
-                <div class="card-body">
-                    <div class="meta-row">
-                        <span class="tag">Modern History</span>
-                        <span class="risk risk-low">Risk: Low</span>
-                    </div>
+                <div class="card">
+                    <p class="era-label">1925 AD</p>
                     <h3>Roaring Twenties NYC</h3>
-                    <p>Step into Harlem jazz clubs and experience the golden age of Broadway.</p>
-                    <div class="card-footer">
-                        <span class="price">2,800 Credits</span>
-                        <a href="booking.html" class="btn btn-small">Select Era</a>
-                    </div>
+                    <p>Discover 1920s jazz culture and downtown city history.</p>
+                    <p class="risk-low">Risk: Low</p>
+                    <p class="price">2,800 Credits</p>
+                    <a href="booking.html" class="btn btn-small">Book Now</a>
                 </div>
-            </article>
+            </div>
+        </section>
 
-            <article class="card">
-                <div class="card-banner era-future">3050 AD</div>
-                <div class="card-body">
-                    <div class="meta-row">
-                        <span class="tag">Far Future</span>
-                        <span class="risk risk-med">Risk: Medium</span>
-                    </div>
-                    <h3>Neo-Orbital Colony</h3>
-                    <p>Tour humanity's first Dyson-ring habitat orbiting Saturn's upper atmosphere.</p>
-                    <div class="card-footer">
-                        <span class="price">5,400 Credits</span>
-                        <a href="booking.html" class="btn btn-small">Select Era</a>
-                    </div>
+        <!-- Future -->
+        <section id="future" class="era-group">
+            <h2>Future</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <p class="era-label">2150 AD</p>
+                    <h3>Neo-Tokyo Sky District</h3>
+                    <p>Visit elevated transit hubs and vertical green gardens of the future.</p>
+                    <p class="risk-low">Risk: Low</p>
+                    <p class="price">4,800 Credits</p>
+                    <a href="booking.html" class="btn btn-small">Book Now</a>
                 </div>
-            </article>
+
+                <div class="card">
+                    <p class="era-label">3050 AD</p>
+                    <h3>Orbital Station Alpha</h3>
+                    <p>Guided tour of an orbital research and travel station.</p>
+                    <p class="risk-med">Risk: Medium</p>
+                    <p class="price">5,400 Credits</p>
+                    <a href="booking.html" class="btn btn-small">Book Now</a>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <div class="container footer-content">
-            <p>&copy; 2089 TimeHop Tours. All Timelines Reserved.</p>
-            <p>Team: Ülkünur Dilmen • Merve İpek • Gökçe Gökdemir</p>
+        <div class="container footer-box">
+            <p>TimeHop Tours - Student Web Project</p>
+            <p>Team: Ülkünur Dilmen, Merve İpek, Gökçe Gökdemir</p>
         </div>
     </footer>
 </body>
