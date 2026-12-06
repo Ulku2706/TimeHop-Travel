@@ -3,118 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TimeHop Tours | Booking & Protocol</title>
+    <title>TimeHop Tours - Booking & Protocol</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <div class="container navbar">
-            <a href="index.html" class="logo">TimeHop <span>Tours</span></a>
+        <div class="container header-box">
+            <a href="index.html" class="logo">TimeHop Tours</a>
             <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="destinations.html">Destinations</a></li>
-                    <li><a href="booking.html" class="active">Booking & Protocol</a></li>
-                </ul>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="booking.html" class="active">Booking & Protocol</a>
             </nav>
         </div>
     </header>
 
     <main class="container section">
-        <header class="page-header">
-            <h1>Jump Reservation & Protocol</h1>
-            <p>Complete your traveler manifest and review mandatory timeline regulations before departure.</p>
-        </header>
+        <h1>Booking & Temporal Protocol</h1>
+        <p class="lead">Fill out your trip details below, check your sample boarding pass, and read the rules.</p>
 
-        <div class="booking-layout">
-            <!-- Semantic HTML Reservation Form -->
-            <section class="form-container">
-                <h2>Passenger Manifest</h2>
-                <form action="#" method="post">
+        <div class="grid-2">
+            <section class="box">
+                <h2>Reservation Form</h2>
+                <form action="#ticket" method="get">
                     <div class="form-group">
-                        <label for="fullname">Full Legal Name (2089 Registry)</label>
-                        <input type="text" id="fullname" name="fullname" placeholder="e.g. Ülkünur Dilmen" required>
+                        <label for="passenger">Passenger Name</label>
+                        <input type="text" id="passenger" name="passenger" placeholder="Enter your name" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="email">Quantum Comms Email</label>
-                        <input type="email" id="email" name="email" placeholder="traveler@chrono.net" required>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="name@example.com" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="destination">Select Historical Destination</label>
+                        <label for="destination">Destination</label>
                         <select id="destination" name="destination" required>
-                            <option value="">-- Choose an Era --</option>
-                            <option value="cretaceous">Late Cretaceous Safari (66,000,000 BC)</option>
-                            <option value="giza">Ancient Giza & Nile (2560 BC)</option>
-                            <option value="rome">Imperial Rome (80 AD)</option>
-                            <option value="florence">Renaissance Florence (1504 AD)</option>
-                            <option value="nyc">Roaring Twenties NYC (1925 AD)</option>
-                            <option value="orbital">Neo-Orbital Colony (3050 AD)</option>
+                            <option value="">Select an era</option>
+                            <option value="Cretaceous Observation Tour">Cretaceous Observation Tour (66,000,000 BC)</option>
+                            <option value="Ancient Giza">Ancient Giza (2560 BC)</option>
+                            <option value="Imperial Rome">Imperial Rome (80 AD)</option>
+                            <option value="Renaissance Florence">Renaissance Florence (1504 AD)</option>
+                            <option value="Roaring Twenties NYC">Roaring Twenties NYC (1925 AD)</option>
+                            <option value="Neo-Tokyo Sky District">Neo-Tokyo Sky District (2150 AD)</option>
+                            <option value="Orbital Station Alpha">Orbital Station Alpha (3050 AD)</option>
                         </select>
                     </div>
 
                     <div class="form-group">
-                        <label for="target-year">Specific Target Year</label>
-                        <input type="text" id="target-year" name="target-year" placeholder="e.g. 1504 AD" required>
+                        <label for="year">Target Year</label>
+                        <input type="text" id="year" name="year" placeholder="e.g. 2150 AD" required>
                     </div>
 
                     <div class="form-group">
-                        <label>Travel Class Tier</label>
-                        <div class="radio-group">
-                            <label><input type="radio" name="tier" value="observer" checked> Observer Class (Standard)</label>
-                            <label><input type="radio" name="tier" value="chrononaut"> VIP Chrononaut (Private Pod)</label>
-                        </div>
+                        <p class="label-text">Travel Tier</p>
+                        <label class="inline-label"><input type="radio" name="tier" value="Standard" checked> Standard</label>
+                        <label class="inline-label"><input type="radio" name="tier" value="Priority"> Priority</label>
                     </div>
 
                     <div class="form-group">
-                        <label for="notes">Special Dietary or Era Gear Notes</label>
-                        <textarea id="notes" name="notes" rows="3" placeholder="Allergies, tunic size, neural translator language..."></textarea>
-                    </div>
-
-                    <div class="form-group checkbox-group">
-                        <label>
-                            <input type="checkbox" name="agree" required>
-                            I agree not to alter historical events or become my own ancestor.
+                        <label class="inline-label">
+                            <input type="checkbox" required>
+                            I accept the Temporal Paradox Rules.
                         </label>
                     </div>
 
-                    <button type="submit" class="btn btn-primary full-width">Confirm Temporal Jump</button>
+                    <button type="submit" class="btn">Confirm Temporal Jump</button>
                 </form>
             </section>
 
-            <!-- Humorous Temporal Paradox Rules Guide -->
-            <aside class="rules-container">
-                <h2>Temporal Paradox Rules</h2>
-                <p class="rules-intro">Violation of any rule below may result in immediate erasure from the timeline (no refunds).</p>
+            <div>
+                <!-- Boarding Pass / Ticket Preview -->
+                <section id="ticket" class="ticket-box">
+                    <h2>Temporal Jump Ticket</h2>
+                    <p class="ticket-status">Status: Confirmed Preview</p>
+                    <p><strong>Agency:</strong> TimeHop Tours</p>
+                    <p><strong>Departure Gate:</strong> Chrono Bay 04</p>
+                    <p><strong>Selected Era Group:</strong> Historical & Future Tours</p>
+                    <p><strong>Seat / Pod Class:</strong> Standard / Priority Pass</p>
+                    <p><strong>Return Protocol:</strong> Automatic Beacon Pickup</p>
+                </section>
 
-                <div class="rule-item">
-                    <h3>1. Do Not Step on Butterflies</h3>
-                    <p>Especially during Prehistoric tours. One squished insect in 66,000,000 BC could turn the 21st century into a society ruled by intelligent lizards.</p>
-                </div>
-
-                <div class="rule-item">
-                    <h3>2. No Selfies With Historical Figures</h3>
-                    <p>Explaining what a smartphone is to Julius Caesar takes 4 hours and ruins the schedule for the whole tour bus.</p>
-                </div>
-
-                <div class="rule-item">
-                    <h3>3. Never Meet Your Past Self</h3>
-                    <p>Direct eye contact with your younger self causes localized reality glitches and an awkward conversation neither of you wants.</p>
-                </div>
-
-                <div class="rule-item">
-                    <h3>4. Leave Modern Tech in Your Pocket</h3>
-                    <p>Do not give Da Vinci a pocket calculator or play modern synth-pop in a 1920s jazz club.</p>
-                </div>
-            </aside>
+                <!-- Temporal Paradox Rules -->
+                <section class="box top-space">
+                    <h2>Temporal Paradox Rules</h2>
+                    <ul class="rules-list">
+                        <li><strong>Rule 1:</strong> Do not touch or move objects in past eras.</li>
+                        <li><strong>Rule 2:</strong> Avoid meeting your past or future self.</li>
+                        <li><strong>Rule 3:</strong> Keep modern gadgets out of historical public areas.</li>
+                        <li><strong>Rule 4:</strong> Stay with your tour guide at all times.</li>
+                    </ul>
+                </section>
+            </div>
         </div>
     </main>
 
     <footer>
-        <div class="container footer-content">
-            <p>&copy; 2089 TimeHop Tours. All Timelines Reserved.</p>
-            <p>Team: Ülkünur Dilmen • Merve İpek • Gökçe Gökdemir</p>
+        <div class="container footer-box">
+            <p>TimeHop Tours - Student Web Project</p>
+            <p>Team: Ülkünur Dilmen, Merve İpek, Gökçe Gökdemir</p>
         </div>
     </footer>
 </body>
